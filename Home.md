@@ -61,11 +61,11 @@ Tip : Before entering the class and taking attendance, it is advised to include 
 choose the subject you need from the list and click submit
 
 
-## Table View
+## Table View:
 
 Different view options to manage and edit the exam hall seating arrangements. You can switch between the following view modes using the navigation options provided above the table
 
-1. ## Default View:
+1. ## Default View
     - ID: Displays the unique ID or roll number of each student.
     - Subject: Displays the subject in which each student will be taking the exam.
     - Actions: Lets you edit or delete each student's information.
@@ -75,13 +75,13 @@ Different view options to manage and edit the exam hall seating arrangements. Yo
         2. Delete : To remove a student's information from the table, click the Delete icon (trash can) in the respective row. This will permanently 
  delete the student's entry.
 
- 2. ## Subject-based View:
+ 2. ## Subject-based View
     - Subject: Displays the subject name .
     - Actions: provides action for editing the subject name for the entire class.
         1. Edit : To modify the subject name ,click the Edit icon (pencil) in the respective row. 
         2. //Todo : mention that editing and making the subjects same will make em combine then single row //
 
- 3. ## Class-based View:
+ 3. ## Class-based View
     - Class: Displays the class or grade information.
     - Subject: Displays the subject for the class.
     - Roll List: Displays the roll numbers of the students taking the exam.
