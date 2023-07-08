@@ -57,7 +57,8 @@ The Students Page allows you to input the details of the students who will be ta
     or it will result in a null entry.
 5.  Click Submit.
 
-Tip : Before entering the class and taking attendance, it is advised to include all the subjects you have exams for in the subjects list. Then, you can choose the subject you need from the list and click submit
+Tip : Before entering the class and taking attendance, it is advised to include all the subjects you have exams for in the subjects list. Then, you can 
+choose the subject you need from the list and click submit
 
 
 ## Table View
@@ -69,8 +70,10 @@ Different view options to manage and edit the exam hall seating arrangements. Yo
     - Subject: Displays the subject in which each student will be taking the exam.
     - Actions: Lets you edit or delete each student's information.
 
-        1. Edit : click the Edit icon (pencil) in the respective row. This allows you to modify the student's ID or subject. Once you have made the changes, click the Done icon (checkmark) to save the changes, or click the Cancel icon (cross) to discard the changes.
-        2. Delete : To remove a student's information from the table, click the Delete icon (trash can) in the respective row. This will permanently delete the student's entry.
+        1. Edit : click the Edit icon (pencil) in the respective row. This allows you to modify the student's ID or subject. Once you have made the 
+ changes, click the Done icon (checkmark) to save the changes, or click the Cancel icon (cross) to discard the changes.
+        2. Delete : To remove a student's information from the table, click the Delete icon (trash can) in the respective row. This will permanently 
+ delete the student's entry.
 
  2. ## Subject-based View:
     - Subject: Displays the subject name .
@@ -91,5 +94,5 @@ Different view options to manage and edit the exam hall seating arrangements. Yo
 
  You can also click the "Clear Table" button located in the top right corner of the table in each view to remove all data entry. 
 
- note: The Table View displays the current seating arrangement information. Any changes made here will affect the exam hall seating plan. Make sure to 
+ Note: The Table View displays the current seating arrangement information. Any changes made here will affect the exam hall seating plan. Make sure to 
  review and confirm the changes before proceeding.
