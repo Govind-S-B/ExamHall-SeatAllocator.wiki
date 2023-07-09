@@ -121,7 +121,10 @@ The generate page will allow you to generate and obtain the seat allocation base
 
 ## Generating the PDF file
 -To generate the PDF file based on the details provided earlier, press the "Generate" button below the session ID field.
-  * Note: If there is any issues with the data inputted, the PDF file will not be generated and a pop-up message will be shown.
+  * Note: If there is any issues with the data inputted, the PDF file generation will be failed and a pop-up message will be shown.
+
+![image](https://github.com/Govind-S-B/ExamHall-SeatAllocator/assets/132686334/fbbc1169-88cb-4424-8841-2353ce142ea4)
+
 
 ## Accessing the generated PDF
 - To access your generated PDF file, click on the [📁] icon next to the Generate button.
