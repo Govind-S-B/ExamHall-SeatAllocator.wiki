@@ -96,3 +96,36 @@ Different view options to manage and edit the exam hall seating arrangements. Yo
 
  Note: The Table View displays the current seating arrangement information. Any changes made here will affect the exam hall seating plan. Make sure to 
  review and confirm the changes before proceeding.
+
+
+
+# Generate page guideline
+
+The generate page will allow you to generate and obtain the seat allocation based on the details provided in the halls and students page.
+
+## Contents:
+-Session ID field.
+-Generate button.
+-Folder button.
+
+## Session ID
+- Here you can enter the date in which the exam is being conducted.
+  * Note: - The format for entering the date is ( DD-MM-YYYY FN/AN )
+          - The FN/AN indicates whether the exam is being conducted forenoon or afternoon.
+          - If the session ID is provided in the wrong format, a pop-up message will be shown. ![image](https://github.com/Govind-S-B/ExamHall-SeatAllocator/assets/132686334/46023bdc-1a86-48d8-9736-1ee892d3596b)
+
+
+- After entering the session ID in the correct format, click the [⚙️] icon to save the session ID.
+
+## Generating the PDF file
+-To generate the PDF file based on the details provided earlier, press the "Generate" button below the session ID field.
+  * Note: If there is any issues with the data inputted, the PDF file will not be generated and a pop-up message will be shown.
+
+## Accessing the generated PDF
+- To access your generated PDF file, click on the [📁] icon next to the Generate button.
+  * Note: - If there is any errors or missing inputs, the PDF will not be generated, thus you will not get any output. 
+
+- A folder will be opened where your file is generated.
+- You can access your file here and see all the seat allocations based on the inputs provided.
+
+Tip: You can close the error pop-up message by clicking the [**x**] icon on the top right corner of the pop-up message.
