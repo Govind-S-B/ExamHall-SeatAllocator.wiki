@@ -79,7 +79,7 @@ Different view options to manage and edit the exam hall seating arrangements. Yo
      - Subject: Displays the subject name .
      - Actions: provides action for editing the subject name for the entire class.
         1. Edit : To modify the subject name ,click the Edit icon (pencil) in the respective row. 
-        2. //Todo : mention that editing and making the subjects same will make em combine then single row //
+        2. //Todo : mention that editing and making the subjects same will make them combine then single row //
 
 3.  ### Class-based View
      - Class: Displays the class or grade information.
@@ -112,7 +112,9 @@ The generate page will allow you to generate and obtain the seat allocation base
 - Here you can enter the date in which the exam is being conducted.
   * Note: - The format for entering the date is ( DD-MM-YYYY FN/AN )
           - The FN/AN indicates whether the exam is being conducted forenoon or afternoon.
-          - If the session ID is provided in the wrong format, a pop-up message will be shown. ![image](https://github.com/Govind-S-B/ExamHall-SeatAllocator/assets/132686334/46023bdc-1a86-48d8-9736-1ee892d3596b)
+          - If the session ID is provided in the wrong format, a pop-up message will be shown.
+![image](https://github.com/Govind-S-B/ExamHall-SeatAllocator/assets/132686334/2c321fd6-4bff-4cc0-9148-2cea83da7111)
+
 
 
 - After entering the session ID in the correct format, click the [⚙️] icon to save the session ID.
