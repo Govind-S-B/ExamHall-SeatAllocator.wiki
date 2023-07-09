@@ -134,4 +134,4 @@ The generate page will allow you to generate and obtain the seat allocation base
 - A folder will be opened where your file is generated.
 - You can access your file here and see all the seat allocations based on the inputs provided.
 
-Tip: You can close the error pop-up message by clicking the [**x**] icon on the top right corner of the pop-up message.
+Tip: You can close the error pop-up message by clicking the [✖] icon on the top right corner of the pop-up message.
