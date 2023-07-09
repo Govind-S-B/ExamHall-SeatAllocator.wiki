@@ -113,6 +113,8 @@ The generate page will allow you to generate and obtain the seat allocation base
   * Note: - The format for entering the date is ( DD-MM-YYYY FN/AN )
           - The FN/AN indicates whether the exam is being conducted forenoon or afternoon.
           - If the session ID is provided in the wrong format, a pop-up message will be shown.
+![image](https://github.com/Govind-S-B/ExamHall-SeatAllocator/assets/132686334/89856a69-aac9-469e-a747-067936c0f0e2)
+
 
 - After entering the session ID in the correct format, click the [⚙️] icon to save the session ID.
 
