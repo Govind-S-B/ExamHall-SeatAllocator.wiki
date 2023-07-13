@@ -1,6 +1,6 @@
 # Getting Started with the Exam Hall Seat Allocator App
 
-- a Credits screen will display contributor's information and GitHub links.
+- A Credits screen will display contributor's information and GitHub links.
 - Use the App Drawer to effortlessly switch between the Halls, Students, and Generate pages, providing access to different functionalities within the app.
 - The Halls Page provides functionality related to exam halls and seating arrangements.
 - The Students Page is dedicated to managing student information.
@@ -86,9 +86,9 @@ Different view options to manage and edit the exam hall seating arrangements. Yo
      - Subject: Displays the subject for the class.
      - Roll List: Displays the roll numbers of the students taking the exam.
      - Actions: Provides options for editing or deleting the class , subject and roll list individually.
-        1. Edit : To make changes to the class details, including the subject and roll list, click the Edit icon (pencil) right next to each element in 
+        1. Edit : To make changes to the class details, including the subject and roll list, click the Edit icon (✏️) right next to each element in 
            the respective row. 
-        2. Delete : To remove an entire class and its details from the table, click the Delete icon (trash can) in the respective row. 
+        2. Delete : To remove an entire class and its details from the table, click the Delete icon (🗑️) in the respective row. 
 
         
 
