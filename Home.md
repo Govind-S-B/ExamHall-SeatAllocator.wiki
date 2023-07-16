@@ -40,7 +40,6 @@ The table displays the following information for each hall:
 
 
 
-
 #  Students Page Guideline
 
 The Students Page allows you to input the details of the students who will be taking the exams.
@@ -70,25 +69,23 @@ Different view options to manage and edit the exam hall seating arrangements. Yo
      - Subject: Displays the subject in which each student will be taking the exam.
      - Actions: Lets you edit or delete each student's information.
 
-        1. Edit : click the Edit icon (pencil) in the respective row. This allows you to modify the student's ID or subject. Once you have made the 
- changes, click the Done icon (checkmark) to save the changes, or click the Cancel icon (cross) to discard the changes.
-        2. Delete : To remove a student's information from the table, click the Delete icon (trash can) in the respective row. This will permanently 
+        1. Edit : click the Edit icon (✎) in the respective row. This allows you to modify the student's ID or subject. Once you have made the 
+ changes, click the Done icon (✔) to save the changes, or click the Cancel icon (✖) to discard the changes.
+        2. Delete : To remove a student's information from the table, click the Delete icon (🗑️) in the respective row. This will permanently 
  delete the student's entry.
 
 2.  ### Subject-based View
      - Subject: Displays the subject name .
      - Actions: provides action for editing the subject name for the entire class.
-        1. Edit : To modify the subject name ,click the Edit icon (pencil) in the respective row. 
-        2. //Todo : mention that editing and making the subjects same will make them combine then single row //
-
+        1. Edit : To modify the subject name ,click the Edit icon next to it
+       
 3.  ### Class-based View
      - Class: Displays the class or grade information.
      - Subject: Displays the subject for the class.
      - Roll List: Displays the roll numbers of the students taking the exam.
      - Actions: Provides options for editing or deleting the class , subject and roll list individually.
-        1. Edit : To make changes to the class details, including the subject and roll list, click the Edit icon (✏️) right next to each element in 
-           the respective row. 
-        2. Delete : To remove an entire class and its details from the table, click the Delete icon (🗑️) in the respective row. 
+        1. Edit : To make changes to the class details, including the subject and roll list, click the Edit icon right next to each element.
+        2. Delete : To remove an entire class and its details from the table, click the Delete icon in the respective row. 
 
         
 
