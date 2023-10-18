@@ -23,9 +23,9 @@
 </ul>
 <p>Quick Navigation:</p>
 <ol>
-<li><a href="#Allocator">The Allocator</a></li>
-<li><a href="#Generator">The pdf Generator</a></li>
-<li><a href="#Flutter">The Flutter Component</a></li>
+<li><a href="#the-allocator-">The Allocator</a></li>
+<li><a href="#the-pdf-generator">The pdf Generator</a></li>
+<li><a href="#the-flutter-component-">The Flutter Component</a></li>
 </ol>
 <h2 id="system-requirements-and-installation">System Requirements and Installation</h2>
 <p>Do refer the readme section in our GitHub Repository!</p>
