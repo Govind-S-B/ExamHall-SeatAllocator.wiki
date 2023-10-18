@@ -23,16 +23,16 @@
 </ul>
 <p>Quick Navigation:</p>
 <ol>
-<li><a href="#the-allocator-">The Allocator</a></li>
+<li><a href="#the-allocator">The Allocator</a></li>
 <li><a href="#the-pdf-generator">The pdf Generator</a></li>
-<li><a href="#the-flutter-component-">The Flutter Component</a></li>
+<li><a href="#the-flutter-component">The Flutter Component</a></li>
 </ol>
 <h2 id="system-requirements-and-installation">System Requirements and Installation</h2>
 <p>Do refer the readme section in our GitHub Repository!</p>
 <blockquote>
 <p>Click here : <a href="https://github.com/Govind-S-B/ExamHall-SeatAllocator/tree/main#readme">EHSA</a>.</p>
 </blockquote>
-<h2 id="the-allocator-a-nameallocatora">The Allocator <a></a></h2>
+<h2 id="the-allocator">The Allocator<a></a></h2>
 <p>The Allocator is the core component of the exam hall seat allocation system, responsible for efficiently distributing students across examination halls .<br>
 It utilizes three distinct allocation modes to achieve optimal seat assignments:</p>
 <h3 id="allocation-modes">Allocation Modes:</h3>
@@ -137,7 +137,7 @@ It utilizes three distinct allocation modes to achieve optimal seat assignments:
 </ul>
 </li>
 </ul>
-<h2 id="the-pdf-generatora-namegeneratora">The pdf Generator<a></a></h2>
+<h2 id="the-pdf-generator">The pdf Generator<a></a></h2>
 <h3 id="overview">Overview:</h3>
 <p>This script is responsible for generating PDF reports based on data fetched from a database. It utilizes the FPDF library to create PDF files containing hall allocation information. It generates 3 pdfs, namely -</p>
 <ol>
@@ -154,52 +154,52 @@ It utilizes three distinct allocation modes to achieve optimal seat assignments:
 <h3 id="table-of-contents">Table of Contents:</h3>
 <ol>
 <li>
-<p><a href="#pdf1-generation">Halls PDF Generation</a></p>
+<p><a href="#halls-pdf-generation">Halls PDF Generation</a></p>
 <ol>
 <li>
-<p><a href="#Data-organization-pdf1">Data Organization</a></p>
+<p><a href="#data-organization">Data Organization</a></p>
 </li>
 <li>
-<p><a href="##Data-processing-pdf1">Data Processing</a></p>
+<p><a href="#data-processing">Data Processing</a></p>
 </li>
 <li>
-<p><a href="#pdf1">PDF Generation</a></p>
+<p><a href="#pdf-generation">PDF Generation</a></p>
 </li>
 </ol>
 </li>
 <li>
-<p><a href="#pdf2-generation">Packaging PDF Generation</a></p>
+<p><a href="#packaging-pdf-generation">Packaging PDF Generation</a></p>
 <ol>
 <li>
-<p><a href="#Data-organization-pdf2">Data Organization</a></p>
+<p><a href="#data-organization-1">Data Organization</a></p>
 </li>
 <li>
-<p><a href="#Data-processing-pdf2">Data Processing</a></p>
+<p><a href="#data-processing-1">Data Processing</a></p>
 </li>
 <li>
-<p><a href="#pdf2">PDF Generation</a></p>
+<p><a href="#pdf-generation-1">PDF Generation</a></p>
 </li>
 </ol>
 </li>
 <li>
-<p><a href="#pdf3-generation">Seating Arrangement PDF Generation</a></p>
+<p><a href="#seating-arrangement-pdf">Seating Arrangement PDF Generation</a></p>
 <ol>
 <li>
-<p><a href="#Data-organization-pdf3">Data Organization</a></p>
+<p><a href="#data-organization-2">Data Organization</a></p>
 </li>
 <li>
-<p><a href="#Data-processing-pdf3">Data Processing</a></p>
+<p><a href="#data-processing-2">Data Processing</a></p>
 </li>
 <li>
-<p><a href="#pdf3">PDF Generation</a></p>
+<p><a href="#pdf-generation-2">PDF Generation</a></p>
 </li>
 </ol>
 </li>
 </ol>
-<h3 id="halls-pdf-generation-a-namepdf1-generationa">Halls PDF Generation <a></a></h3>
+<h3 id="halls-pdf-generation">Halls PDF Generation<a></a></h3>
 <hr>
 <p>The “Halls PDF Generation” script is responsible for creating PDF documents that display class allocations to various halls. These PDFs are intended for easy access on notice boards. The script retrieves data from a database and organizes it into the PDF document. The data organization process involves three main steps:</p>
-<h4 id="data-organization-a-namedata-organization-pdf1a"><strong>Data Organization</strong> <a></a></h4>
+<h4 id="halls-data-organization"><strong>Data Organization</strong><a></a></h4>
 <ol>
 <li><strong>Fetching Data</strong>:</li>
 </ol>
@@ -223,7 +223,7 @@ It utilizes three distinct allocation modes to achieve optimal seat assignments:
 <p><code>PDF_list</code> is initialized to hold the lists of roll numbers, in each hall.</p>
 </li>
 </ul>
-<h4 id="data-processing-a-namedata-processing-pdf1a"><strong>Data Processing</strong> <a></a></h4>
+<h4 id="data-processing-a-namedata-processing-pdf1a"><strong>Data Processing</strong><a></a></h4>
 <ul>
 <li>
 <p>The script processes the data by checking if the class and hall match the previous record.</p>
@@ -247,7 +247,7 @@ It utilizes three distinct allocation modes to achieve optimal seat assignments:
 - Class 'B', Hall 'H1': (1,2,3)
 - Class 'B', Hall 'H2': (4,5)
 </code></pre>
-<h4 id="pdf-generation-a-namepdf1a"><strong>PDF Generation</strong> <a></a></h4>
+<h4 id="pdf-generation-a-namepdf1a"><strong>PDF Generation</strong><a></a></h4>
 <p>The pdf generation involves the following steps:</p>
 <ul>
 <li>
@@ -265,10 +265,10 @@ It utilizes three distinct allocation modes to achieve optimal seat assignments:
 <p><strong>Saving</strong>: The PDF is saved with a filename that includes the date and session.</p>
 </li>
 </ul>
-<h3 id="packaging-pdf-generation-a-namepdf2-generationa">Packaging PDF Generation <a></a></h3>
+<h3 id="packaging-pdf-generation-a-namepdf2-generationa">Packaging PDF Generation<a></a></h3>
 <hr>
 <p>The “Packaging List PDF Generation” script creates PDF reports displaying information about candidates, their respective classes, subjects, and the number of candidates for each hall.</p>
-<h4 id="data-organizationa-namedata-organization-pdf2a">Data Organization<a></a></h4>
+<h4 id="packaging-data-organization">Data Organization<a></a></h4>
 <p>The “Packaging PDF Generation” script generates PDF reports displaying candidate information, including their classes, subjects, and the number of candidates for each hall. The process for this script is as follows:</p>
 <ol>
 <li>
@@ -307,7 +307,7 @@ It utilizes three distinct allocation modes to achieve optimal seat assignments:
 </ul>
 </li>
 </ul>
-<h4 id="pdf-generation-a-namepdf2a"><strong>PDF Generation</strong> <a></a></h4>
+<h4 id="pdf-generation-a-namepdf2a"><strong>PDF Generation</strong><a></a></h4>
 <p>The PDF Generation process involves the following steps:</p>
 <ul>
 <li>
@@ -328,10 +328,10 @@ It utilizes three distinct allocation modes to achieve optimal seat assignments:
 <p><strong>Saving</strong>: The resulting PDF is saved with a filename that includes the session information for easy reference.</p>
 </li>
 </ul>
-<h3 id="seating-arrangement-pdf-generation-a-name-pdf3-generationa">Seating Arrangement PDF Generation <a></a></h3>
+<h3 id="seating-arrangement-pdf-generation-a-name-pdf3-generationa">Seating Arrangement PDF Generation<a></a></h3>
 <hr>
 <p>The “Seating Arrangement PDF Generation” script is responsible for creating PDF documents that display the seating arrangement of students in various halls. The script retrieves data from a database and organizes it into the PDF document. The process involves three main steps:</p>
-<h4 id="data-organization-a-namedata-organization-pdf3a"><strong>Data Organization</strong> <a></a></h4>
+<h4 id="seating-arrangement-data-organization"><strong>Data Organization</strong><a></a></h4>
 <ol>
 <li>
 <p><strong>Fetching Data</strong>:</p>
@@ -364,14 +364,14 @@ It utilizes three distinct allocation modes to achieve optimal seat assignments:
 <code>[['Hall A', 'Class X', 'Class Y'], ['Hall B', 'Class Z']]</code></p>
 </li>
 </ol>
-<h4 id="data-processing-a-namedata-processing-pdf3a"><strong>Data Processing</strong> <a></a></h4>
+<h4 id="data-processing-a-namedata-processing-pdf3a"><strong>Data Processing</strong><a></a></h4>
 <p>The script processes the data to create the seating arrangement:</p>
 <ul>
 <li>For each hall, the script combines a list of seats and the corresponding student roll numbers.</li>
 <li>If seat numbers are missing in the data, the script adds them with a placeholder ("-").</li>
 <li>The script calculates the number of rows required based on the number of seats and divides the seating information into chunks for each row.</li>
 </ul>
-<h4 id="pdf-generation-a-namepdf3a"><strong>PDF Generation</strong> <a></a></h4>
+<h4 id="pdf-generation-a-namepdf3a"><strong>PDF Generation</strong><a></a></h4>
 <p>The PDF generation process is as follows:</p>
 <ul>
 <li>
@@ -393,7 +393,7 @@ It utilizes three distinct allocation modes to achieve optimal seat assignments:
 <p><strong>Saving</strong>: The resulting PDF is saved with a filename that includes the date and session information for easy reference.</p>
 </li>
 </ul>
-<h2 id="the-flutter-component-a-namefluttera">The Flutter Component <a></a></h2>
+<h2 id="the-flutter-component">The Flutter Component<a></a></h2>
 <p>This component is responsible for creating the user interface (UI) and handling user interactions for the Exam Hall Seat Allocator system. Here’s an overview of the main components and how they work:</p>
 <h3 id="project-structure">Project Structure</h3>
 <hr>
@@ -405,7 +405,7 @@ It utilizes three distinct allocation modes to achieve optimal seat assignments:
 <p><strong><code>constants/contributordata.dart</code></strong> : This file contains information [name, contributions, GitHub profile link and avatar] of all the contributors to the project.</p>
 </li>
 <li>
-<p><strong><code>enums/page_type.dart</code></strong> : This contains the names of various pages in the application, which may be seen in the <a href="#mainstruct">main application structure</a>.</p>
+<p><strong><code>enums/page_type.dart</code></strong> : This contains the names of various pages in the application, which may be seen in the <a href="#main-application-structure">main application structure</a>.</p>
 </li>
 <li>
 <p><strong><code>models</code></strong>:</p>
@@ -435,7 +435,7 @@ It utilizes three distinct allocation modes to achieve optimal seat assignments:
 </li>
 <li>
 <p><code>generate_page.dart</code> : This file loads the allocator , to allocate the seats by providing it with the necessary arguments :- The name of the input database and the output database.<br>
-If allocation is successful, then it loads the pdf generator , that generates 3 pdf files - Halls, Packing and the seating arrangement of students. For further info see <a href="#Generator">generator</a>.</p>
+If allocation is successful, then it loads the pdf generator , that generates 3 pdf files - Halls, Packing and the seating arrangement of students. For further info see <a href="#the-pdf-generator">generator</a>.</p>
 </li>
 <li>
 <p><code>manual_edit.dart</code> : It provides a user interface for manual seat allocation editing and PDF generation. Users can select a hall, allocate and deallocate seats, and generate PDF reports.</p>
@@ -444,19 +444,19 @@ If allocation is successful, then it loads the pdf generator , that generates 3 
 <p><code>main.dart</code> : This is the main entry point for the Flutter app, managing navigation, state, and the primary app structure.</p>
 </li>
 </ol>
-<h3 id="main-application-structure-a-name-mainstruct-a">Main Application Structure <a> </a></h3>
+<h3 id="main-application-structure">Main Application Structure<a></a></h3>
 <p>EHSA’s Flutter component is organized into 3 different pages:</p>
 <ol>
-<li><a href="#halls">Halls Page</a></li>
-<li><a href="#students">Students Page</a></li>
-<li><a href="#generatorpage">Generate Page</a>
+<li><a href="#halls-page">Halls Page</a></li>
+<li><a href="#students-page">Students Page</a></li>
+<li><a href="#generate-page">Generate Page</a>
 <ul>
-<li><a href="#Manual">Manual Edit</a></li>
+<li><a href="#manual-edit">Manual Edit</a></li>
 </ul>
 </li>
 </ol>
 <p><img src="image.png" alt="here"></p>
-<h3 id="halls-page--a--namehalls--a"><strong>Halls Page</strong>  <a>  </a></h3>
+<h3 id="halls-page--a--namehalls--a"><strong>Halls Page</strong><a></a></h3>
 <hr>
 <ul>
 <li>
@@ -475,7 +475,7 @@ If allocation is successful, then it loads the pdf generator , that generates 3 
 - The <code>Clear Table</code> option deletes the table and clears the screen.</p>
 </li>
 </ul>
-<h3 id="students-page-a--namestudents--a"><strong>Students Page</strong> <a>  </a></h3>
+<h3 id="students-page-a--namestudents--a"><strong>Students Page</strong><a></a></h3>
 <hr>
 <ul>
 <li>
@@ -545,20 +545,20 @@ If allocation is successful, then it loads the pdf generator , that generates 3 
 </ul>
 </li>
 </ul>
-<h3 id="generate-page-a--namegeneratorpage--a"><strong>Generate Page</strong> <a>  </a></h3>
+<h3 id="generate-page-a--namegeneratorpage--a"><strong>Generate Page</strong><a></a></h3>
 <hr>
 <ul>
 <li>
 <p><a href="https://github.com/Govind-S-B/ExamHall-SeatAllocator/blob/dev/ehsa_frontend/lib/generate_page.dart">Click here</a> to view the code on the GitHub Repository.</p>
 </li>
 <li>
-<p><strong>Purpose</strong>: This page is dedicated to generating seat allocation reports [See the various PDF Reports on the <a href="#Generator">Pdf Generator Section</a>].</p>
+<p><strong>Purpose</strong>: This page is dedicated to generating seat allocation reports [See the various PDF Reports on the <a href="#the-pdf-generator">Pdf Generator Section</a>].</p>
 </li>
 <li>
 <p><strong>User Interface Components</strong> :</p>
 <ul>
 <li>The session ID is entered in the Session ID Text field.</li>
-<li>It contains an <code>Enable randomisation</code> check box ,buttons for generating PDFs, <a href="#Manual">manual editing</a>, and viewing generated files.</li>
+<li>It contains an <code>Enable randomisation</code> check box ,buttons for generating PDFs, <a href="#manual-edit">manual editing</a>, and viewing generated files.</li>
 </ul>
 </li>
 <li>
@@ -580,7 +580,7 @@ If allocation is successful, then it loads the pdf generator , that generates 3 
 <li>
 <p><strong>Manual Editing</strong>:</p>
 <ul>
-<li>The “Manual Edit” button navigates to a new screen for making certain specific changes. See <a href="#Manual">Manual Edit</a>.</li>
+<li>The “Manual Edit” button navigates to a new screen for making certain specific changes. See <a href="#manual-edit">Manual Edit</a>.</li>
 </ul>
 </li>
 <li>
@@ -593,7 +593,7 @@ If allocation is successful, then it loads the pdf generator , that generates 3 
 </ul>
 </li>
 </ul>
-<h3 id="manual-edit-a-name--manuala">Manual Edit <a></a></h3>
+<h3 id="manual-edit-a-name--manuala">Manual Edit<a></a></h3>
 <p>The manual edit option is provided for making changes in the allocated seats, by the allocator program.</p>
 <hr>
 <p><em><strong>User Interface</strong></em></p>
